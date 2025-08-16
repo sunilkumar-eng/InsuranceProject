@@ -23,4 +23,9 @@ public void quoteCreationSanchayPlus() {
 	
 	
 }
+	@Test(priority = 2,enabled = true)
+	public void quoteCreationSanchayPlusWithLogin() {
+		System.out.println("Executing quoteCreationSanchayPlusWithLogin");
+		
+	}
 }
